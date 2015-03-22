@@ -1,1 +1,1 @@
-[Credentials]()
+[Credentials](https://github.com/recombinators/landsat/wiki/Credentials)
