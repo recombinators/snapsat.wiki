@@ -1,1 +1,1 @@
-[Credentials](https://github.com/recombinators/landsat/wiki/Credentials)
+[Credentials](https://github.com/recombinators/landsat/wiki/Credentials) - [Secrets](https://github.com/constanthatz/landsatAWSdeploy/wiki/Secrets)
